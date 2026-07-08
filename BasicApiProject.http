@@ -1,0 +1,6 @@
+@BasicApiProject_HostAddress = http://localhost:5125
+
+GET {{BasicApiProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
